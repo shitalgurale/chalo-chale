@@ -1,0 +1,326 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="icon" href="./assets/images/favicon-16x16.png" type="image/x-icon">
+    <title>All Destinations - Chalo Chale</title>
+    <link rel="stylesheet" href="./assets/css/bootstrap.min.css">
+    <link rel="stylesheet" href="./assets/css/style.css">
+   <!-- <link rel="stylesheet" href="./assets/css/destinations.css">-->
+    
+</head>
+<body>
+<section class="hero">
+
+  <nav class="navbar navbar-expand-lg navbar-light">
+    <div class="container-fluid">
+     <div class="logo">
+      <img class="logo-image" src="./assets/images/black-text-chalo-chale-logo.png">
+      </div>
+     <!--<a class="navbar-brand" href="index.html">Chalo<span class="logotext">Chale</span></a>
+    -->
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="navbarSupportedContent">
+    <ul class="navbar-nav mx-auto mb-2 mb-lg-0">
+        <li class="nav-item">
+          <a class="nav-link active" aria-current="page" href="index.html">Home</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link active" aria-current="page" href="destinations.html">Destinations</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link active" aria-current="page" href="tour-packages.html">Tour Packages</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link active" aria-current="page" href="about.html">About</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link active" aria-current="page" href="contact.html">Contact</a>
+        </li>
+        
+    </ul>
+        <!-- Buttons -->
+      <form class="d-flex gap-2 justify-content-center">
+
+        <a href="sign-up.html"><button class="btn" type="button">Sign Up</button></a>
+        <a href="booking-form.html"><button class="btn" type="button">Plan Your Trip</button></a>
+
+      </form>
+
+
+    </div>
+
+  </div>
+</nav>
+
+
+
+    <div id="carouselExample" class="carousel slide">
+  <div class="carousel-inner">
+    <div class="carousel-item active">
+      <img src="./assets/images/destinations-hero.jpg" class="d-block w-100" alt="Banner Image">
+
+      <div class="carousel-caption">
+        <h1>Explore All Destinations</h1>
+        <p>
+          Find your next adventure from our curated list of amazing places worldwide.
+        </p>
+      </div>
+    </div>
+   </div>
+
+<div class="de-container">
+ 
+    <div class="de-input-box">
+    
+      <div class="row">
+      <input class="de-input" type="text" placeholder="Search Destinations...">
+      </div>
+      <div class="row">
+    <!--<input class="de-input" type="Date" placeholder="Search Destinations">-->
+    <div class="dropdown">
+  <select class="de-input1" name="categories" id="categories">
+  <option value="All Categories">All Categories</option>
+  <option value="Beaches & Icelands">Beaches & Icelands</option>
+  <option value=">Mountains & Hills">Mountains & Hills</option>
+  <option value="Heritage & Culture">Heritage & Culture</option>
+  <option value="City Explorations">City Explorations</option>
+</select>
+</div>
+      </div>      
+      <div class="row">
+      <div class="dropdown">
+  <select class="de-input1" name="prices" id="prices">
+  <option value="price">Any Price</option>
+  <option value="Budget">Budget(Under ₹50k)</option>
+  <option value=">mrange">Mid-Range(₹50k-₹1L)</option>
+  <option value="luxury">Luxury(Above ₹1L)</option>
+  
+</select>
+</div>
+      </div>
+<div class="row">
+<div class="dropdown">
+  <select class="de-input1" name="ratings" id="ratings">
+  <option value="rating">Any Rating</option>
+  <option value="hrating">4.5 & Above</option>
+  <option value=">mrating">4.0 & Above</option>
+  <option value="lrating">3.5 & Above</option>
+  
+</select>
+</div>
+      </div>
+
+<div class="row">
+<div class="dropdown">
+  <select class="de-input1" name="cars" id="cars">
+  <option value="durating">Any Duration</option>
+  <option value="short">Short(1-3 Days)</option>
+  <option value=">medium">Medium(4-7 Days)</option>
+  <option value="long">Long(8+ Days)</option>
+  
+</select>
+</div>
+      </div>
+
+
+    <button class="btn-outline-warning de-ebtn">Reset Filters</button>
+    </div>
+  
+    </div>
+</section>
+<!--
+<h4>FEATURED DESTINATIONS</h4>
+<h2>Top Destinations For You</h2>
+-->
+
+<div class="de-card-container">
+<div class="de-card">
+  <img src="./assets/images/maldives.webp" class="card-img-top" alt="Maldives">
+  <div class="card-body">
+    <h5 class="card-title">Maldives</h5>
+    <p class="card-text">Experience crystal-clear waters, luxurious overwater villas, and unforgettable island sunsets.</p>
+    <button class="de-package-btn">Explore Package</button>
+    
+  </div>
+</div>
+
+<div class="de-card">
+  <img src="./assets/images/switzerland.webp" class="card-img-top" alt="Maldives">
+  <div class="card-body">
+    <h5 class="card-title">Swiss Alps</h5>
+    <p class="card-text">Explore breathtaking mountain landscapes, charming villages, and scenic alpine adventures.</p>
+    <button class="de-package-btn">Explore Package</button>
+  </div>
+</div>
+<div class="de-card">
+  <img src="./assets/images/santorini.webp" class="card-img-top" alt="Maldives">
+  <div class="card-body">
+    <h5 class="card-title">Santorini</h5>
+    <p class="card-text">Discover iconic whitewashed architecture, blue domes, and spectacular Aegean sunsets.</p>
+    <button class="de-package-btn">Explore Package</button>
+  </div>
+</div>
+<div class="de-card">
+  <img src="./assets/images/bali.webp" class="card-img-top" alt="Maldives">
+  <div class="card-body">
+    <h5 class="card-title">Bali</h5>
+    <p class="card-text">Enjoy tropical beaches, lush rice terraces, ancient temples, and vibrant local culture.<br /><br /></p>
+    <button class="de-package-btn">Explore Package</button>
+  </div>
+</div>
+
+
+<div class="de-card">
+  <img src="./assets/images/paris.webp" class="card-img-top" alt="Maldives">
+  <div class="card-body">
+    <h5 class="card-title">Paris</h5>
+    <p class="card-text">Visit world-famous landmarks, charming cafés, museums, and romantic city streets.<br /><br /></p>
+    <button class="de-package-btn">Explore Package</button>
+  </div>
+</div>
+<div class="de-card">
+  <img src="./assets/images/dubai.webp" class="card-img-top" alt="Maldives">
+  <div class="card-body">
+    <h5 class="card-title">Dubai</h5>
+    <p class="card-text">Experience luxury shopping, desert safaris, futuristic skylines, and iconic attractions.</p>
+    <button class="de-package-btn">Explore Package</button>
+  </div>
+</div>
+
+<div class="de-card">
+  <img src="./assets/images/thailand.webp" class="card-img-top" alt="Maldives">
+  <div class="card-body">
+    <h5 class="card-title">Thailand</h5>
+    <p class="card-text">Relax on beautiful beaches while exploring vibrant markets, temples, and island adventures.</p>
+    <button class="de-package-btn">Explore Package</button>
+  </div>
+</div>
+<div class="de-card">
+  <img src="./assets/images/historical-temple.webp" class="card-img-top" alt="Maldives">
+  <div class="card-body">
+    <h5 class="card-title">Jaipur</h5>
+    <p class="card-text">Explore magnificent forts, royal palaces, colorful bazaars, and rich Rajasthani heritage.</p>
+    <button class="de-package-btn">Explore Package</button>
+  </div>
+</div>
+
+</div>
+
+
+
+
+
+
+
+<div class="services-container">
+  <div class="container-box">
+    <div class="row">
+    <div class="col-4 content">
+  <img class="travel-kit" src="./assets/images/travel-kit.png">
+  </div>
+  <div class="col-3 content">
+  <h3>Get Travel Inspiration & Exclusive Deals</h3>
+  <p>Subscribe to our newsletter and get the best travel tips and offers straight to your inbox.</p>
+  </div>
+  <div class="col-5 content">
+    <div class="container input-box1">
+    <div class="rowbtn">
+
+      
+    <input class="input1" type="text" placeholder="Enter Your Email Address">
+    <button class="btn1">Subscribe Now</button>
+    
+    </div>
+    </div>
+    </div>
+
+  </div>
+  </div>
+</div>
+
+
+<footer>
+  <div class="footer-container">
+    <div class="footer-box" style="width:100%;">
+     <a class="navbar-brand1 f-navbar-brand" href="">Chalo<span class="logotext1">Chale</span></a>
+    <p class="card-text f-card-text">Your trusted travel partner for unforgettable <br />journeys across the globe.</p>
+    
+                <div class="social-icons">
+                <a href=""><i class="fa-brands fa-instagram"></i></a>
+                <a href=""><i class="fa-brands fa-facebook"></i></a>
+                <a href=""><i class="fa-brands fa-whatsapp"></i></a>
+                <a href=""><i class="fa-brands fa-x-twitter"></i></a>
+                </div>
+                </div>
+
+                 <div class="footer-box">
+                <h3>Quick Links</h3>
+                <ul class="footer-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="destinations.html">Destinations</a></li>
+                <li><a href="tour-packages.html">Tour Packages</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="contact.html">Contact</a></li>
+                </ul>
+                
+            </div>
+
+          <div class="footer-box">
+                <h3>Top Destinations</h3>
+                <ul class="footer-links">
+                <li><a href="">Maldives</a></li>
+                <li><a href="">Switzerland</a></li>
+                <li><a href="">Greece</a></li>
+                <li><a href="">Thailand</a></li>
+                <li><a href="">Bali</a></li>
+                </ul>
+                
+            </div>
+
+
+            <div class="footer-box">
+                <h3>Support</h3>
+                <ul class="footer-links">
+                <li><a href="">FAQs</a></li>
+                <li><a href="">Booking Policy</a></li>
+                <li><a href="">Privacy Policy</a></li>
+                <li><a href="">Terms & Conditions</a></li>
+                <li><a href="">Cancellation Policy</a></li>
+                </ul>
+                
+            </div>
+
+            <div class="footer-box">
+                <h3>Contact Us</h3>
+                <ul class="footer-links">
+                <li><a href="">+91 1234567890</a></li>
+                <li><a href="">info@chalochale.com</a></li>
+                <li><a href="">123 Travel Street,<br/>
+                  New Delhi, India</a></li>
+                </ul>
+                
+            </div>
+            </div>
+            
+
+
+ <!--Copyright Section-->
+        <div class="footer-bottom">
+            <p class="package-card-text">© 2026 ChaloChale. All Rights Reserved.</p>
+            <p class="package-card-text">Made with ❤️ for travelers</p>
+        </div>
+</footer>
+  
+
+
+
+
+</body>
+<script src="https://kit.fontawesome.com/1f1f28ab15.js" crossorigin="anonymous"></script>
+<script src="./assets/js/bootstrap.min.js"></script>
+<script src="./assets/js/script.js"></script>
+</html>

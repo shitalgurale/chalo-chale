@@ -1,0 +1,386 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="./assets/css/bootstrap.min.css">
+    <link rel="stylesheet" href="./assets/css/style.css">
+</head>
+<body>
+
+
+  <nav class="navbar navbar-expand-lg navbar-light">
+    <div class="container-fluid">
+     <div class="logo">
+      <img class="logo-image" src="./assets/images/black-text-chalo-chale-logo.png">
+      </div>
+     <!--<a class="navbar-brand" href="index.html">Chalo<span class="logotext">Chale</span></a>
+    -->
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="navbarSupportedContent">
+    <ul class="navbar-nav mx-auto mb-2 mb-lg-0">
+        <li class="nav-item">
+          <a class="nav-link active" aria-current="page" href="index.html">Home</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link active" aria-current="page" href="destinations.html">Destinations</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link active" aria-current="page" href="tour-packages.html">Tour Packages</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link active" aria-current="page" href="about.html">About</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link active" aria-current="page" href="contact.html">Contact</a>
+        </li>
+        
+    </ul>
+        <!-- Buttons -->
+      <form class="d-flex gap-2 justify-content-center">
+
+        <a href="sign-up.html"><button class="btn" type="button">Sign Up</button></a>
+        <a href="booking-form.html"><button class="btn" type="button">Plan Your Trip</button></a>
+
+      </form>
+
+
+    </div>
+
+  </div>
+</nav>
+
+
+<div id="carouselExample" class="carousel slide">
+  <div class="carousel-inner">
+    <div class="carousel-item active">
+      <img src="./assets/images/about-hero.jpg" class="d-block w-100" alt="Banner Image">
+
+      <div class="carousel-caption">
+        <h1>Get in Touch</h1>
+        <p>
+          We are here to help you plan your next unforgettable journey. Reach out to us today.</p>
+      </div>
+    </div>
+   </div>
+
+
+
+
+   <section class="contact-section">
+    <div class="container">
+
+        <div class="row g-4">
+
+            <!-- Left Side -->
+            <div class="col-lg-5">
+
+                <div class="contact-heading">
+                    <h4>CONTACT DETAILS</h4>
+                    <h2>We'd Love to Hear From You</h2>
+
+                    <p>
+                        Whether you have a question about our tour packages,
+                        need assistance with a booking, or just want to say
+                        hello, our team is ready to answer all your questions.
+                    </p>
+                </div>
+
+                <!-- Card -->
+                <div class="contact-card d-flex">
+                    <div class="contact-icon">
+                        <i class="fa-regular fa-address-book" style="color: rgb(0, 0, 0);"></i>
+                    </div>
+
+                    <div>
+                        <h4>Office Headquarters</h4>
+
+                        <p>
+                            123 Travel Street, Connaught Place<br>
+                            New Delhi, 110001, India
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Card -->
+
+                <div class="contact-card d-flex">
+                    <div class="contact-icon">
+                        <i class="fa-solid fa-phone-volume" style="color: rgb(0, 0, 0);"></i>
+                    </div>
+
+                    <div>
+                        <h4>Phone Number</h4>
+
+                        <p>+91 98765 43210</p>
+                        <p>Mon-Sat 9 AM to 7 PM</p>
+                    </div>
+                </div>
+
+                <!-- Card -->
+
+                <div class="contact-card d-flex">
+                    <div class="contact-icon">
+                        <i class="fa-solid fa-envelope" style="color: rgb(0, 0, 0);"></i>
+                    </div>
+
+                    <div>
+                        <h4>Email Address</h4>
+
+                        <p>info@chalochale.com</p>
+                        <p>support@chalochale.com</p>
+                    </div>
+                </div>
+
+            </div>
+
+            <!-- Right Side -->
+
+            <div class="col-lg-7">
+
+                <div class="booking-form">
+
+                    <h3>Send a Booking Enquiry</h3>
+
+                    <form>
+
+                        <div class="row">
+
+                            <div class="col-md-6 mb-3">
+
+                                <label>Full Name *</label>
+
+                                <input type="text"
+                                    class="form-control"
+                                    placeholder="John Doe" required>
+
+                            </div>
+
+                            <div class="col-md-6 mb-3">
+
+                                <label>Email Address *</label>
+
+                                <input type="email"
+                                    class="form-control"
+                                    placeholder="john@email.com" required>
+
+                            </div>
+
+                            <div class="col-md-6 mb-3">
+
+                                <label>Phone Number *</label>
+
+                                <input type="text"
+                                    class="form-control"
+                                    placeholder="+91 90000 00000" required>
+
+                            </div>
+
+                            <div class="col-md-6 mb-3">
+
+                                <label>Destination of Interest</label>
+
+                                <input type="text"
+                                    class="form-control"
+                                    placeholder="Eg. Maldives">
+
+                            </div>
+
+                            <div class="col-md-6 mb-3">
+
+                                <label>Expected Travel Date</label>
+
+                                <input type="date"
+                                    class="form-control">
+
+                            </div>
+
+                            <div class="col-md-6 mb-3">
+
+                                <label>Number of Travelers</label>
+
+                                <input type="number"
+                                    class="form-control"
+                                    placeholder="2">
+
+                            </div>
+
+                            <div class="col-12 mb-4">
+
+                                <label>Your Message</label>
+
+                                <textarea class="form-control"
+                                    rows="5"
+                                    placeholder="Tell us about your dream trip..."></textarea>
+
+                            </div>
+
+                            <div class="col-12">
+
+                                <button class="btn enquiry-btn">
+                                    Send Enquiry
+                                </button>
+
+                            </div>
+
+                        </div>
+
+                    </form>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+</section>
+
+
+
+
+
+
+<section class="location-section py-5">
+    <div class="container">
+
+        <div class="text-center mb-5">
+            <h6 class="location-subtitle">OUR LOCATION</h6>
+            <h2 class="location-title">Visit Our Office</h2>
+        </div>
+
+        <div class="map-container">
+
+            <iframe
+                src="https://www.google.com/maps?q=Connaught+Place,+New+Delhi&output=embed"
+                allowfullscreen=""
+                loading="lazy"
+                referrerpolicy="no-referrer-when-downgrade">
+            </iframe>
+
+        </div>
+
+    </div>
+</section>
+
+
+
+
+
+<div class="services-container">
+  <div class="container-box">
+    <div class="row">
+    <div class="col-4 content">
+  <img class="travel-kit" src="./assets/images/travel-kit.png">
+  </div>
+  <div class="col-3 content">
+  <h3>Get Travel Inspiration & Exclusive Deals</h3>
+  <p>Subscribe to our newsletter and get the best travel tips and offers straight to your inbox.</p>
+  </div>
+  <div class="col-5 content">
+    <div class="container input-box1">
+    <div class="rowbtn">
+
+      
+    <input class="input1" type="text" placeholder="Enter Your Email Address">
+    <button class="btn1">Subscribe Now</button>
+    
+    </div>
+    </div>
+    </div>
+
+  </div>
+  </div>
+</div>
+
+
+
+
+
+
+
+<footer>
+  <div class="footer-container">
+    <div class="footer-box" style="width:100%;">
+         <!--   <img class="logo-image1" src="./assets/images/black-bg-chalo-chale-logo.png">-->
+
+     <a class="navbar-brand1 f-navbar-brand" href="">Chalo<span class="logotext1">Chale</span></a>
+    <p class="card-text f-card-text">Your trusted travel partner for unforgettable <br />journeys across the globe.</p>
+    
+                <div class="social-icons">
+                <a href=""><i class="fa-brands fa-instagram"></i></a>
+                <a href=""><i class="fa-brands fa-facebook"></i></a>
+                <a href=""><i class="fa-brands fa-whatsapp"></i></a>
+                <a href=""><i class="fa-brands fa-x-twitter"></i></a>
+                </div>
+                </div>
+
+                 <div class="footer-box">
+                <h3>Quick Links</h3>
+                <ul class="footer-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="destinations.html">Destinations</a></li>
+                <li><a href="tour-packages.html">Tour Packages</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="contact.html">Contact</a></li>
+                </ul>
+                
+            </div>
+
+          <div class="footer-box">
+                <h3>Top Destinations</h3>
+                <ul class="footer-links">
+                <li><a href="">Maldives</a></li>
+                <li><a href="">Switzerland</a></li>
+                <li><a href="">Greece</a></li>
+                <li><a href="">Thailand</a></li>
+                <li><a href="">Bali</a></li>
+                </ul>
+                
+            </div>
+
+
+            <div class="footer-box">
+                <h3>Support</h3>
+                <ul class="footer-links">
+                <li><a href="">FAQs</a></li>
+                <li><a href="">Booking Policy</a></li>
+                <li><a href="">Privacy Policy</a></li>
+                <li><a href="">Terms & Conditions</a></li>
+                <li><a href="">Cancellation Policy</a></li>
+                </ul>
+                
+            </div>
+
+            <div class="footer-box">
+                <h3>Contact Us</h3>
+                <ul class="footer-links">
+                <li><a href="">+91 1234567890</a></li>
+                <li><a href="">info@chalochale.com</a></li>
+                <li><a href="">123 Travel Street,<br/>
+                  New Delhi, India</a></li>
+                </ul>
+                
+            </div>
+            </div>
+            
+
+
+ <!--Copyright Section-->
+        <div class="footer-bottom">
+            <p class="package-card-text">© 2026 ChaloChale. All Rights Reserved.</p>
+            <p class="package-card-text">Made with ❤️ for travelers</p>
+        </div>
+</footer>
+  
+
+
+    
+</body>
+<script src="https://kit.fontawesome.com/1f1f28ab15.js" crossorigin="anonymous"></script>
+<script src="./assets/js/bootstrap.min.js"></script>
+<script src="./assets/js/script.js"></script>
+</html>

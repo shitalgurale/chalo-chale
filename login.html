@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="icon" href="./assets/images/favicon-16x16.png" type="image/x-icon">
+    <title>Chalo Chale</title>
+    <link rel="stylesheet" href="./assets/css/bootstrap.min.css">
+    <link rel="stylesheet" href="./assets/css/style.css">
+</head>
+<body>
+<section class="hero">
+
+  <nav class="navbar navbar-expand-lg navbar-light">
+    <div class="container-fluid">
+     <div class="logo">
+      <img class="logo-image" src="./assets/images/black-text-chalo-chale-logo.png">
+      </div>
+     <!--<a class="navbar-brand" href="index.html">Chalo<span class="logotext">Chale</span></a>
+    -->
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="navbarSupportedContent">
+    <ul class="navbar-nav mx-auto mb-2 mb-lg-0">
+        <li class="nav-item">
+          <a class="nav-link active" aria-current="page" href="index.html">Home</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link active" aria-current="page" href="destinations.html">Destinations</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link active" aria-current="page" href="tour-packages.html">Tour Packages</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link active" aria-current="page" href="about.html">About</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link active" aria-current="page" href="contact.html">Contact</a>
+        </li>
+        
+    </ul>
+        <!-- Buttons -->
+      <form class="d-flex gap-2 justify-content-center">
+
+        <a href="sign-up.html"><button class="btn" type="button">Sign Up</button></a>
+        <a href="booking-form.html"><button class="btn" type="button">Plan Your Trip</button></a>
+
+      </form>
+
+
+    </div>
+
+  </div>
+</nav>
+
+
+
+    <!--Start Login Form Section-->
+    
+        
+    <section class="auth-container">
+        <div class="auth-box">
+            
+               <h2>Login to Chalo<span>Chale</span></h2>
+            <form>
+                <input type="email" placeholder="Enter Email" id="email" required>  
+                
+            <div style="position: relative;">
+
+                <input type="password" placeholder="Enter Password" id="password" required>  
+                <span onclick="togglePassword()"
+                    style="position:absolute; right:30px; top:50%; transform:translateY(-50%); cursor:pointer;">
+                <i class="fa-solid fa-eye"></i>
+                </span>    
+            </div>     
+                <button type="button" onclick="login()">Login</button>
+            
+            </form>
+
+        <p id="error" style="color: #eb6424;"></p>
+        <p> <a href="sign-up.html">Forget Password</a></p>
+
+        <p>Don't have an account <a href="sign-up.html">Sign Up</a></p>
+    </div>
+</section>
+    <!--End Login Form Section-->
+
+
+</section>
+
+
+<footer>
+  <div class="footer-container">
+    <div class="footer-box" style="width:100%;">
+         <!--   <img class="logo-image1" src="./assets/images/black-bg-chalo-chale-logo.png">-->
+
+     <a class="navbar-brand1 f-navbar-brand" href="">Chalo<span class="logotext1">Chale</span></a>
+    <p class="card-text f-card-text">Your trusted travel partner for unforgettable <br />journeys across the globe.</p>
+    
+                <div class="social-icons">
+                <a href=""><i class="fa-brands fa-instagram"></i></a>
+                <a href=""><i class="fa-brands fa-facebook"></i></a>
+                <a href=""><i class="fa-brands fa-whatsapp"></i></a>
+                <a href=""><i class="fa-brands fa-x-twitter"></i></a>
+                </div>
+                </div>
+
+                 <div class="footer-box">
+                <h3>Quick Links</h3>
+                <ul class="footer-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="destinations.html">Destinations</a></li>
+                <li><a href="tour-packages.html">Tour Packages</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="contact.html">Contact</a></li>
+                </ul>
+                
+            </div>
+
+          <div class="footer-box">
+                <h3>Top Destinations</h3>
+                <ul class="footer-links">
+                <li><a href="">Maldives</a></li>
+                <li><a href="">Switzerland</a></li>
+                <li><a href="">Greece</a></li>
+                <li><a href="">Thailand</a></li>
+                <li><a href="">Bali</a></li>
+                </ul>
+                
+            </div>
+
+
+            <div class="footer-box">
+                <h3>Support</h3>
+                <ul class="footer-links">
+                <li><a href="">FAQs</a></li>
+                <li><a href="">Booking Policy</a></li>
+                <li><a href="">Privacy Policy</a></li>
+                <li><a href="">Terms & Conditions</a></li>
+                <li><a href="">Cancellation Policy</a></li>
+                </ul>
+                
+            </div>
+
+            <div class="footer-box">
+                <h3>Contact Us</h3>
+                <ul class="footer-links">
+                <li><a href="">+91 1234567890</a></li>
+                <li><a href="">info@chalochale.com</a></li>
+                <li><a href="">123 Travel Street,<br/>
+                  New Delhi, India</a></li>
+                </ul>
+                
+            </div>
+            </div>
+            
+
+
+ <!--Copyright Section-->
+        <div class="footer-bottom">
+            <p class="package-card-text">© 2026 ChaloChale. All Rights Reserved.</p>
+            <p class="package-card-text">Made with ❤️ for travelers</p>
+        </div>
+</footer>
+  
+
+
+</body>
+<script src="https://kit.fontawesome.com/1f1f28ab15.js" crossorigin="anonymous"></script>
+<script src="./assets/js/bootstrap.min.js"></script>
+<script src="./assets/js/script.js"></script>
+</html>
