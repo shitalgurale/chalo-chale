@@ -380,7 +380,7 @@ h5, p b{
 
 }
 
-label{
+.home-label{
     font-size: 15px;
     font-weight: bold;
     margin-left: 40px;
@@ -1208,11 +1208,27 @@ h5, p b{
 }
 
 
-
+/*
 .contact-section{
     margin:80px;
     background:#fff;
     justify-content: space-between;
+}
+
+*/
+
+
+
+.contact-section{
+    width:100%;
+    margin:0;
+    padding:70px 5%;
+    background:#fff;
+}
+
+.contact-section .row{
+    width:100%;
+    margin:0;
 }
 
 
@@ -1273,11 +1289,14 @@ h5, p b{
 /* Form */
 
 .booking-form{
+    width:100%;
+    max-width:100%;
     background:#fff;
     border:1px solid #e5e7eb;
     border-radius:20px;
     padding:35px;
     box-shadow:0 10px 25px rgba(0,0,0,.05);
+    box-sizing:border-box;
 }
 
 .booking-form h3{
@@ -1287,21 +1306,27 @@ h5, p b{
 }
 
 .booking-form label{
+    display:block;
+    width:100%;
     font-size:14px;
     font-weight:600;
-    margin-bottom:8px;
+    margin:0 0 8px 0;
 }
 
-.form-control{
+.booking-form .form-control{
+    width:100%;
     height:50px;
     border-radius:8px;
+    box-sizing:border-box;
 }
 
-textarea.form-control{
+.booking-form textarea.form-control{
     height:auto;
+    min-height:130px;
+    resize:vertical;
 }
 
-.form-control:focus{
+.booking-form .form-control:focus{
     box-shadow:none;
     border-color:#eb6424;
 }
@@ -1314,8 +1339,8 @@ textarea.form-control{
     padding:12px;
     font-weight:600;
     border:none;
+    margin:0;
 }
-
 .enquiry-btn:hover{
     background:#d95517;
     color:#fff;
