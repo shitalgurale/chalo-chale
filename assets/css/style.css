@@ -54,6 +54,8 @@ body{
     height: 40px;
     width: 120px;
 }
+
+/*
 .about-container{
     justify-content: space-between;
     margin: 80px;
@@ -115,6 +117,64 @@ body{
 .about-card-content{
  margin-left: 30px;
 }
+
+
+
+*/
+
+
+
+/* =========================
+   ABOUT PAGE
+========================= */
+
+.about-section{
+    padding: 70px 0;
+}
+
+.about-content-box{
+    padding: 20px;
+}
+
+.about-title{
+    color:#eb6424;
+    font-size:15px;
+    font-weight:700;
+    letter-spacing:2px;
+    margin-bottom:15px;
+}
+
+.about-heading{
+    color:#111;
+    font-size:42px;
+    font-weight:700;
+    line-height:1.2;
+    margin-bottom:20px;
+}
+
+.about-content{
+    color:#777;
+    font-size:16px;
+    font-weight:400;
+    line-height:1.8;
+    word-spacing:2px;
+    margin-bottom:15px;
+}
+
+.about-image-box{
+    width:100%;
+    text-align:center;
+}
+
+.our-story{
+    width:100%;
+    max-width:550px;
+    height:400px;
+    object-fit:cover;
+    border-radius:50px;
+}
+
+
 
 /* Section */
 
@@ -1205,8 +1265,8 @@ h5, p b{
 .contact-card p{
     color:#6b7280;
     margin-bottom:6px;
-    font-size:15px;
-    font-weight: 400px;
+    font-size : 12px;
+    font-weight: 500px;
 }
 
 
@@ -1824,7 +1884,7 @@ span{
 
 
     .row{
-        flex-direction:column;
+       /* flex-direction:column;  */
         align-items:center;
     }
 
